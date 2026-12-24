@@ -14,7 +14,7 @@ category VARCHAR(50),
 quantity INT,
 unit_price DECIMAL(10,2),
 total_amount DECIMAL(10,2)
-)
+);
 
 INSERT INTO sales VALUES (1001, '2024-01-05', 201, 301, 'Laptop Pro 15',      'Computación', 2, 1200.00, 2400.00);
 INSERT INTO sales VALUES (1002, '2024-01-08', 202, 302, 'Mouse Inalámbrico',  'Accesorios',  5,   28.00,  140.00);
